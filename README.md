@@ -37,3 +37,5 @@ npm run lint && npm run format:check
 ```
 
 Licence: Apache-2.0 (see [LICENSE](LICENSE)).
+
+Deako and its logo are trademarks of Deako. This integration is unofficial and is not affiliated with, endorsed or sponsored by Deako.

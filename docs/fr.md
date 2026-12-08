@@ -93,3 +93,5 @@ ajouter et chaque arrêt gardé.
   que Gladys ; nouveaux essais après 5 ou 15 s, puis 30 s, 1, 2, puis toutes les 5 minutes.
 - Rien dans Découverte : vérifiez dans l’application Deako que les
   interrupteurs appartiennent au profil de ce Connect.
+
+Deako et son logo sont des marques de Deako. Cette intégration est non officielle, sans lien avec Deako ni approuvée par Deako.

@@ -89,6 +89,7 @@ Handoff document: what is done, what was decided, what comes next.
 - No unit on the brightness feature: the core lists none for the light category.
 - Manifest: no `keywords` / `countries` yet (they need Gladys 5.3.0); category
   `lighting`.
+- 2026-12-08 — Logo: permitted; https://www.deako.com/legal/ §11 says the Deako logos and trademarks are trademarks of Deako, no ban on nominative use; logo = https://cdn.deako.com/wp-content/uploads/2025/01/logo-black.svg (header of the press page https://www.deako.com/press/); holder Deako read in §11.
 
 ## Next
 

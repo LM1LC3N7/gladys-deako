@@ -87,3 +87,5 @@ devices to add, and every Off held.
   as Gladys; new tries after 5 or 15 s, then 30 s, 1, 2, then every 5 minutes.
 - Nothing in Discover: check in the Deako app that the switches belong to the
   profile of this Connect.
+
+Deako and its logo are trademarks of Deako. This integration is unofficial and is not affiliated with, endorsed or sponsored by Deako.
